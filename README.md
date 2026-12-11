@@ -1,4 +1,4 @@
-![Grainy ASCII art of a physicist drawing sweeping arcs on a chalkboard](assets/chalkboard-ascii.png)
+![Blocky ASCII art of a physicist drawing arcs beside equations on a chalkboard](assets/chalkboard-ascii-blocky.png)
 
 # Hi, I'm Ali.
 
