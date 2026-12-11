@@ -4,7 +4,8 @@
 
 I'm a University of Alberta student who likes following an interesting question all the way to working software.
 
-Sometimes that means a neural network steering a spaceship. Sometimes it's a theme park on the Moon or a tool that checks whether a data query got the right answer. I enjoy moving between the mathematics, the engineering, and the experience of using what I build.
+I am curious about the world live for the "Aha" moment.
+I enjoy the intersection between the mathematics, physics, engineering, and products that win in free markets.
 
 ### A few things I've built
 
