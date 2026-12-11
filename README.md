@@ -11,7 +11,7 @@ I enjoy the intersection between the mathematics, physics, engineering, and prod
 
 | Project | The question behind it | Explore |
 | --- | --- | --- |
-| **Workgraph** | What if you could see, revisit, and branch the working versions your coding agent builds? | [Demo and release](https://github.com/aliiqbal24/workgraph/releases/tag/v2.0.0) · [Source](https://github.com/aliiqbal24/workgraph) |
+| **Workgraph** | **Real-time multiplayer in the v4 preview.** Multiple people can talk to the same live Codex session and see its replies together. | [v2 demo and release](https://github.com/aliiqbal24/workgraph/releases/tag/v2.0.0) · [Source](https://github.com/aliiqbal24/workgraph) |
 | **ZecAgent** | How can an agent prepare a payment while the user retains control? | [Policy-gated wallet and MCP tools](https://github.com/aliiqbal24/ZecAgent) |
 | **MOONPARK — A NEAR Future** | What happens when the shops in a lunar theme park run on their own NEAR wallets? **NEAR Hackathon finalist out of 2,000+ submissions.** | [Play](https://nearmoonpark.vercel.app) · [Source](https://github.com/aliiqbal24/nearmoonpark) |
 | **Self-Navigating Spaceship** | What happens when small neural networks compete to survive an asteroid course? | [Try it](https://aliiqbal24.github.io/Self-Navigating-Spaceship/) · [Source](https://github.com/aliiqbal24/Self-Navigating-Spaceship) |
