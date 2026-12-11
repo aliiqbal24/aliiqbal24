@@ -4,7 +4,7 @@
 
 I'm a University of Alberta student who likes following an interesting question all the way to working software.
 
-I am curious about the world live for the "Aha" moment.
+I am curious about the world, and live for the "Aha" moment.
 I enjoy the intersection between the mathematics, physics, engineering, and products that win in free markets.
 
 ### A few things I've built
