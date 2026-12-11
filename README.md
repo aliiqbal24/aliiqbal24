@@ -1,17 +1,18 @@
+![Grainy ASCII art of a physicist drawing sweeping arcs on a chalkboard](assets/chalkboard-ascii.png)
+
 # Hi, I'm Ali.
 
 I'm a University of Alberta student who likes following an interesting question all the way to working software.
 
-Sometimes that means a neural network steering a spaceship. Sometimes it's a workout companion, a data reliability tool, or a game about robots taking a missing lunch much too seriously. I enjoy moving between the mathematics, the engineering, and the experience of using what I build.
+Sometimes that means a neural network steering a spaceship. Sometimes it's a theme park on the Moon or a tool that checks whether a data query got the right answer. I enjoy moving between the mathematics, the engineering, and the experience of using what I build.
 
 ### A few things I've built
 
 | Project | The question behind it | Explore |
 | --- | --- | --- |
 | **ZecAgent** | How can an agent prepare a payment while the user retains control? | [Policy-gated wallet and MCP tools](https://github.com/aliiqbal24/ZecAgent) |
-| **No Lunch Left Behind** | Can a small browser game tell a memorable, absurd story? | [Play](https://no-lunch-left-behind.vercel.app) · [Three.js source](https://github.com/aliiqbal24/no-lunch-left-behind) |
+| **MOONPARK — A NEAR Future** | What happens when the shops in a lunar theme park run on their own NEAR wallets? **NEAR Hackathon finalist out of 2,000+ submissions.** | [Play](https://nearmoonpark.vercel.app) · [Source](https://github.com/aliiqbal24/nearmoonpark) |
 | **Self-Navigating Spaceship** | What happens when small neural networks compete to survive an asteroid course? | [Try it](https://aliiqbal24.github.io/Self-Navigating-Spaceship/) · [Source](https://github.com/aliiqbal24/Self-Navigating-Spaceship) |
-| **FitPal** | What if your workout progress also helped a virtual gym buddy grow? | [React Native app and screenshots](https://github.com/aliiqbal24/FitPal---Mobile-App) |
 | **DataRepo Doctor** | How do we know a data query returned the right result, rather than just a response? | [Retrieval monitor and architecture](https://github.com/aliiqbal24/DataRepo-Doctor) |
 | **Neural Collapse Replication** | How does a classifier's learned geometry change during training? | [MNIST experiments, plots, and report](https://github.com/aliiqbal24/Neural-Collapse-Replication) |
 
